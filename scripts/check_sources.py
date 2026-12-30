@@ -12,10 +12,10 @@ SOURCES = {
     "JEE Advanced 2027": "https://jeeadv.ac.in/",
     "IISER IAT 2027": "https://iiseradmission.in/",
     "NEST 2027": "https://www.nestexam.in/",
-    "BITSAT 2027": "https://www.bitsadmission.com/",
+    "BITSAT 2027": "https://admissions.bits-pilani.ac.in/FD/FD.html",
     "CUET-UG 2027": "https://cuet.nta.nic.in/",
     "VITEEE 2027": "https://viteee.vit.ac.in/",
-    "MET 2027": "https://www.manipal.edu/",
+    "MET 2027": "https://admissions.manipal.edu/engineering/",
     "COMEDK UGET 2027": "https://www.comedk.org/",
     "IIIT Hyderabad UGEE 2027": "https://ugadmissions.iiit.ac.in/",
 }
