@@ -1,5 +1,1289 @@
 {
-  "checked_at": "Not yet run",
-  "summary": "The scheduled monitor has not completed its first run.",
-  "sources": []
+  "checked_at": "2026-12-30T13:27:29+00:00",
+  "summary": "8/10 official homepages reachable; 106 date-bearing snippets found; 106 new since last scan. All candidates require human verification.",
+  "reachable_count": 8,
+  "source_count": 10,
+  "new_candidate_count": 106,
+  "sources": [
+    {
+      "exam": "JEE Main 2027",
+      "homepage": "https://jeemain.nta.nic.in/",
+      "reachable": true,
+      "pages_checked": [
+        "https://jeemain.nta.nic.in/",
+        "https://jeemain.nta.nic.in/document-category/2025-public-notices/",
+        "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/",
+        "https://jeemain.nta.nic.in/public-notices/"
+      ],
+      "error": null
+    },
+    {
+      "exam": "JEE Advanced 2027",
+      "homepage": "https://jeeadv.ac.in/",
+      "reachable": true,
+      "pages_checked": [
+        "https://jeeadv.ac.in/"
+      ],
+      "error": null
+    },
+    {
+      "exam": "IISER IAT 2027",
+      "homepage": "https://iiseradmission.in/",
+      "reachable": true,
+      "pages_checked": [
+        "https://iiseradmission.in/",
+        "https://iiseradmission.in/admissions",
+        "https://iiseradmission.in/notices"
+      ],
+      "error": null
+    },
+    {
+      "exam": "NEST 2027",
+      "homepage": "https://www.nestexam.in/",
+      "reachable": false,
+      "pages_checked": [],
+      "error": "URLError"
+    },
+    {
+      "exam": "BITSAT 2027",
+      "homepage": "https://www.bitsadmission.com/",
+      "reachable": false,
+      "pages_checked": [],
+      "error": "URLError"
+    },
+    {
+      "exam": "CUET-UG 2027",
+      "homepage": "https://cuet.nta.nic.in/",
+      "reachable": true,
+      "pages_checked": [
+        "https://cuet.nta.nic.in/"
+      ],
+      "error": null
+    },
+    {
+      "exam": "VITEEE 2027",
+      "homepage": "https://viteee.vit.ac.in/",
+      "reachable": true,
+      "pages_checked": [
+        "https://viteee.vit.ac.in/"
+      ],
+      "error": null
+    },
+    {
+      "exam": "MET 2027",
+      "homepage": "https://www.manipal.edu/",
+      "reachable": true,
+      "pages_checked": [
+        "https://www.manipal.edu/"
+      ],
+      "error": null
+    },
+    {
+      "exam": "COMEDK UGET 2027",
+      "homepage": "https://www.comedk.org/",
+      "reachable": true,
+      "pages_checked": [
+        "https://www.comedk.org/",
+        "https://www.comedk.org/about-uget-and-notification-2026",
+        "https://www.comedk.org/about-uget-and-notification-2025",
+        "https://www.comedk.org/about-uget-and-notification-2024",
+        "https://www.comedk.org/about-uget-and-notification-2023",
+        "https://www.comedk.org/about-uget-and-notification-2022"
+      ],
+      "error": null
+    },
+    {
+      "exam": "IIIT Hyderabad UGEE 2027",
+      "homepage": "https://ugadmissions.iiit.ac.in/",
+      "reachable": true,
+      "pages_checked": [
+        "https://ugadmissions.iiit.ac.in/"
+      ],
+      "error": null
+    }
+  ],
+  "candidates": [
+    {
+      "fingerprint": "908b288e09e4d485",
+      "exam": "JEE Main 2027",
+      "dates_found": [
+        "09 April 2025"
+      ],
+      "context": "ination (JEE Main) – 2025 Session-II from Modern Institute of Engineering & Technology (TC Code- 37395) to Khamargachi Priva Accessible Version : View(206 KB) Release of Admit Cards for the Candidates of JEE(Main)-2025 Session-2 (April 2025) scheduled to appear on 07, 08 and 09 April 2025-Reg. Accessible Version : View(495 KB) Page - 1 of 4 Next Copyright Policy Privacy Policy Hyperlink Policy Terms and Conditions He",
+      "source_url": "https://jeemain.nta.nic.in/document-category/2025-public-notices/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "f1aa5946d4c8b8ed",
+      "exam": "JEE Main 2027",
+      "dates_found": [
+        "09 April 2025"
+      ],
+      "context": "g & Technology (TC Code- 37395) to Khamargachi Priva Accessible Version : View(206 KB) Release of Admit Cards for the Candidates of JEE(Main)-2025 Session-2 (April 2025) scheduled to appear on 07, 08 and 09 April 2025-Reg. Accessible Version : View(495 KB) Page - 1 of 4 Next Copyright Policy Privacy Policy Hyperlink Policy Terms and Conditions Help Content Owned and Maintained by National Testing Agency Designed, Dev",
+      "source_url": "https://jeemain.nta.nic.in/document-category/2025-public-notices/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "07f674cad2a8bf33",
+      "exam": "JEE Main 2027",
+      "dates_found": [
+        "October 24, 2026"
+      ],
+      "context": "026 2025 Public Notices Syllabus Information Bulletin FAQ Advisory and Instructions for the Candidates of JEE(Main) – 2025 Session-1 Contact Us English Close Home Online Application Form for JEE (Main) 2027 – Session 1 Share on Facebook Share on X (formerly Twitter) Share on Linkedin Online Application Form for JEE (Main) 2027 – Session 1 Publish Date: October 24, 2026 Online Application Form for JEE (Main) 2027 – Se",
+      "source_url": "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "45b522a08dcc710a",
+      "exam": "JEE Main 2027",
+      "dates_found": [
+        "October 24, 2026"
+      ],
+      "context": "Session-1 Contact Us English Close Home Online Application Form for JEE (Main) 2027 – Session 1 Share on Facebook Share on X (formerly Twitter) Share on Linkedin Online Application Form for JEE (Main) 2027 – Session 1 Publish Date: October 24, 2026 Online Application Form for JEE (Main) 2027 – Session 1 Copyright Policy Privacy Policy Hyperlink Policy Terms and Conditions Help Content Owned and Maintained by National",
+      "source_url": "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "a07cb393bea9b01a",
+      "exam": "JEE Main 2027",
+      "dates_found": [
+        "October 24, 2026"
+      ],
+      "context": "Session 1 Share on Facebook Share on X (formerly Twitter) Share on Linkedin Online Application Form for JEE (Main) 2027 – Session 1 Publish Date: October 24, 2026 Online Application Form for JEE (Main) 2027 – Session 1 Copyright Policy Privacy Policy Hyperlink Policy Terms and Conditions Help Content Owned and Maintained by National Testing Agency Designed, Developed and hosted by National Informatics Centre , Minist",
+      "source_url": "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "19f948f551bfc239",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Dates Notices IISERs Alumni FAQs Contact IISER Admissions 2027 × Home About IISER TVM Academic Programmes Admission Process Aptitude Test (IAT) Soon Eligibility Criteria Important Dates Soon Seat Matrix Soon Fees & SAF Refund Soon Closing Ranks Soon Forms & Certificates Soon Notices & Updates Participating IISERs Alumni Journeys FAQs Contact & Helpdesk × IISER Aptitude Test (IAT 2027) Soon Computer Based Test (CBT) o",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "405530f297eeee7c",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "ceptance Fee (SAF) Soon SAF amount ₹ 35,000 / ₹ 17,500 and withdrawal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announc",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "022d18d2e546a78b",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Soon SAF amount ₹ 35,000 / ₹ 17,500 and withdrawal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official cir",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "c92f8a4ef6334c0e",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "t ₹ 35,000 / ₹ 17,500 and withdrawal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and adm",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "444e2b117b0ae384",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "awal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and admission updates Participating IIS",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "c02c5d74adff2bbc",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and admission updates Participating IISERs Berhampur, Bhopal, Kolkata, Mohali, Pun",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "cfb9e3f13646ea86",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "ortant Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and admission updates Participating IISERs Berhampur, Bhopal, Kolkata, Mohali, Pune, TVM, and Tirupati Alumni Journeys Videos of IISER graduates on",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "7d2919439c8ffcaa",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Videos of IISER graduates on PhDs, research, faculty roles and industry careers Frequently Asked Questions (FAQs) Detailed answers for candidates and parents No matching results found. ADMISSIONS OPEN 2027 Official Admissions Film Start Your Journey of Discovery at IISERs! Premier basic and interdisciplinary science education & research in India IAT 2027 Exam: June 6, 2027 (Sunday) Explore Programmes Featured Video S",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "52c6e6bac9cc765e",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "graduates on PhDs, research, faculty roles and industry careers Frequently Asked Questions (FAQs) Detailed answers for candidates and parents No matching results found. ADMISSIONS OPEN 2027 Official Admissions Film Start Your Journey of Discovery at IISERs! Premier basic and interdisciplinary science education & research in India IAT 2027 Exam: June 6, 2027 (Sunday) Explore Programmes Featured Video Start your journe",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "07cfa5cb85a2cbcf",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "faculty roles and industry careers Frequently Asked Questions (FAQs) Detailed answers for candidates and parents No matching results found. ADMISSIONS OPEN 2027 Official Admissions Film Start Your Journey of Discovery at IISERs! Premier basic and interdisciplinary science education & research in India IAT 2027 Exam: June 6, 2027 (Sunday) Explore Programmes Featured Video Start your journey of discovery at IISERs! HD ",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "a1420e2fb807d897",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "h in India IAT 2027 Exam: June 6, 2027 (Sunday) Explore Programmes Featured Video Start your journey of discovery at IISERs! HD 7 IISERs Consortium IAT 2027 Gateway Open ADMISSIONS OPEN 2027 Estd. 2008 Admissions Open IISER Thiruvananthapuram Science with a Human Touch Biological Sciences, Chemical Sciences, Physical Sciences, Mathematical Sciences, Data Sciences, Earth Environmental and Sustainability Sciences 5-Yea",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "e9b1b6dd4e2dc631",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": ", 2027 (Sunday) Explore Programmes Featured Video Start your journey of discovery at IISERs! HD 7 IISERs Consortium IAT 2027 Gateway Open ADMISSIONS OPEN 2027 Estd. 2008 Admissions Open IISER Thiruvananthapuram Science with a Human Touch Biological Sciences, Chemical Sciences, Physical Sciences, Mathematical Sciences, Data Sciences, Earth Environmental and Sustainability Sciences 5-Year BS-MS Dual Degree IAT 2027: Ju",
+      "source_url": "https://iiseradmission.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "c459bb9faff803f0",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Dates Notices IISERs Alumni FAQs Contact IISER Admissions 2027 × Home About IISER TVM Academic Programmes Admission Process Aptitude Test (IAT) Soon Eligibility Criteria Important Dates Soon Seat Matrix Soon Fees & SAF Refund Soon Closing Ranks Soon Forms & Certificates Soon Notices & Updates Participating IISERs Alumni Journeys FAQs Contact & Helpdesk × IISER Aptitude Test (IAT 2027) Soon Computer Based Test (CBT) o",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "3b9c7a7a312453b2",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "ceptance Fee (SAF) Soon SAF amount ₹ 35,000 / ₹ 17,500 and withdrawal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announc",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "53c731fc8e7344a6",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Soon SAF amount ₹ 35,000 / ₹ 17,500 and withdrawal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official cir",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "92de9c4b73f61ac5",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "t ₹ 35,000 / ₹ 17,500 and withdrawal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and adm",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "7eaa6c390cef2801",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "awal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and admission updates Participating IIS",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "beca2937afd56a2f",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and admission updates Participating IISERs Berhampur, Bhopal, Kolkata, Mohali, Pun",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "cee703bed119237a",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "ortant Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and admission updates Participating IISERs Berhampur, Bhopal, Kolkata, Mohali, Pune, TVM, and Tirupati Alumni Journeys Videos of IISER graduates on",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "c32a9bfbf0c03774",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Videos of IISER graduates on PhDs, research, faculty roles and industry careers Frequently Asked Questions (FAQs) Detailed answers for candidates and parents No matching results found. Admission Process IISER Aptitude Test (IAT 2027) is scheduled for June 6, 2027 (Sunday). Detailed admission and counselling schedules will be announced later. Will be updated soon — please check back for official announcements. Return ",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "53ae8103d76387c1",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "graduates on PhDs, research, faculty roles and industry careers Frequently Asked Questions (FAQs) Detailed answers for candidates and parents No matching results found. Admission Process IISER Aptitude Test (IAT 2027) is scheduled for June 6, 2027 (Sunday). Detailed admission and counselling schedules will be announced later. Will be updated soon — please check back for official announcements. Return to Home Home | A",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "0537fe48978cce0a",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "stry careers Frequently Asked Questions (FAQs) Detailed answers for candidates and parents No matching results found. Admission Process IISER Aptitude Test (IAT 2027) is scheduled for June 6, 2027 (Sunday). Detailed admission and counselling schedules will be announced later. Will be updated soon — please check back for official announcements. Return to Home Home | Admissions | Important Dates Soon | Notices | Alumni",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "d55811b598c0230f",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Detailed answers for candidates and parents No matching results found. Admission Process IISER Aptitude Test (IAT 2027) is scheduled for June 6, 2027 (Sunday). Detailed admission and counselling schedules will be announced later. Will be updated soon — please check back for official announcements. Return to Home Home | Admissions | Important Dates Soon | Notices | Alumni | FAQs | Contact Indian Institute of Science E",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "bbc30e4490c3334b",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "ers for candidates and parents No matching results found. Admission Process IISER Aptitude Test (IAT 2027) is scheduled for June 6, 2027 (Sunday). Detailed admission and counselling schedules will be announced later. Will be updated soon — please check back for official announcements. Return to Home Home | Admissions | Important Dates Soon | Notices | Alumni | FAQs | Contact Indian Institute of Science Education and ",
+      "source_url": "https://iiseradmission.in/admissions",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "cc5f70e867a77bb9",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Dates Notices IISERs Alumni FAQs Contact IISER Admissions 2027 × Home About IISER TVM Academic Programmes Admission Process Aptitude Test (IAT) Soon Eligibility Criteria Important Dates Soon Seat Matrix Soon Fees & SAF Refund Soon Closing Ranks Soon Forms & Certificates Soon Notices & Updates Participating IISERs Alumni Journeys FAQs Contact & Helpdesk × IISER Aptitude Test (IAT 2027) Soon Computer Based Test (CBT) o",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "71d5453c6819816b",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "ceptance Fee (SAF) Soon SAF amount ₹ 35,000 / ₹ 17,500 and withdrawal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announc",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "8827dbe4057a98e3",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Soon SAF amount ₹ 35,000 / ₹ 17,500 and withdrawal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official cir",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "61ba705614f0b96b",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "t ₹ 35,000 / ₹ 17,500 and withdrawal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and adm",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "9c01cff030a70671",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "awal refund rules Round-Wise Closing Ranks Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and admission updates Participating IIS",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "802cff7f42ecff76",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "Soon Overall category closing ranks across Rounds 1 through 9 Important Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and admission updates Participating IISERs Berhampur, Bhopal, Kolkata, Mohali, Pun",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "a876eecddad399bd",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "ortant Dates & Schedules Soon Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats Notices & Announcements Official circulars and admission updates Participating IISERs Berhampur, Bhopal, Kolkata, Mohali, Pune, TVM, and Tirupati Alumni Journeys Videos of IISER graduates on",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "cb360a3ad320d8c5",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "December 14, 2026"
+      ],
+      "context": "Videos of IISER graduates on PhDs, research, faculty roles and industry careers Frequently Asked Questions (FAQs) Detailed answers for candidates and parents No matching results found. Bulletin Board Notices & Announcements Stay updated with the latest press releases, brochures, and announcements from the Joint Admissions Committee (JAC). December 14, 2026 Examination Notice #1 Announcement of IAT 2027 Examination Da",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "d62b40724559b5f4",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "December 14, 2026",
+        "June 6, 2027"
+      ],
+      "context": "estions (FAQs) Detailed answers for candidates and parents No matching results found. Bulletin Board Notices & Announcements Stay updated with the latest press releases, brochures, and announcements from the Joint Admissions Committee (JAC). December 14, 2026 Examination Notice #1 Announcement of IAT 2027 Examination Date The IISER Aptitude Test (IAT) 2027 will be conducted on Sunday, June 6, 2027 across centres in I",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "f6390839533fb8e8",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "December 14, 2026",
+        "June 6, 2027"
+      ],
+      "context": "es and parents No matching results found. Bulletin Board Notices & Announcements Stay updated with the latest press releases, brochures, and announcements from the Joint Admissions Committee (JAC). December 14, 2026 Examination Notice #1 Announcement of IAT 2027 Examination Date The IISER Aptitude Test (IAT) 2027 will be conducted on Sunday, June 6, 2027 across centres in India. View Important Dates Home | Admissions",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "68d15dd45f81c387",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "xamination Notice #1 Announcement of IAT 2027 Examination Date The IISER Aptitude Test (IAT) 2027 will be conducted on Sunday, June 6, 2027 across centres in India. View Important Dates Home | Admissions | Important Dates Soon | Notices | Alumni | FAQs | Contact Indian Institute of Science Education and Research Thiruvananthapuram, Maruthamala PO, Vithura, Thiruvananthapuram - 695551, Keralam. askjac2027@iisertvm.ac.",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "085fb09da90ed19b",
+      "exam": "IISER IAT 2027",
+      "dates_found": [
+        "June 6, 2027"
+      ],
+      "context": "nouncement of IAT 2027 Examination Date The IISER Aptitude Test (IAT) 2027 will be conducted on Sunday, June 6, 2027 across centres in India. View Important Dates Home | Admissions | Important Dates Soon | Notices | Alumni | FAQs | Contact Indian Institute of Science Education and Research Thiruvananthapuram, Maruthamala PO, Vithura, Thiruvananthapuram - 695551, Keralam. askjac2027@iisertvm.ac.in +91 471 2778585 / +9",
+      "source_url": "https://iiseradmission.in/notices",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "09b9e24d59dd6bfd",
+      "exam": "CUET-UG 2027",
+      "dates_found": [
+        "07 June 2026"
+      ],
+      "context": "– reg. Final Answer Keys for CUET(UG) – 2026 Display of Provisional Answer Keys and Question Papers with Recorded Responses for Answer Key Challenge of Common University Entrance Test [CUET (UG)]-2026 -reg. Successful Conduct of Common University Entrance Test (UG) – CUET (UG) 2026-reg. Release of admit cards for re-scheduled candidates for CUET (UG)- 2026 on 06-07 June 2026-reg. Re-scheduling of examination for the ",
+      "source_url": "https://cuet.nta.nic.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "e84cf526edef7705",
+      "exam": "CUET-UG 2027",
+      "dates_found": [
+        "07 June 2026",
+        "30.05.2026"
+      ],
+      "context": "ys and Question Papers with Recorded Responses for Answer Key Challenge of Common University Entrance Test [CUET (UG)]-2026 -reg. Successful Conduct of Common University Entrance Test (UG) – CUET (UG) 2026-reg. Release of admit cards for re-scheduled candidates for CUET (UG)- 2026 on 06-07 June 2026-reg. Re-scheduling of examination for the candidates affected due to technical glitch in CUET (UG) – 2026 on 30.05.2026",
+      "source_url": "https://cuet.nta.nic.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "cd63bcd6962d34d1",
+      "exam": "CUET-UG 2027",
+      "dates_found": [
+        "07 June 2026",
+        "30.05.2026"
+      ],
+      "context": "nswer Key Challenge of Common University Entrance Test [CUET (UG)]-2026 -reg. Successful Conduct of Common University Entrance Test (UG) – CUET (UG) 2026-reg. Release of admit cards for re-scheduled candidates for CUET (UG)- 2026 on 06-07 June 2026-reg. Re-scheduling of examination for the candidates affected due to technical glitch in CUET (UG) – 2026 on 30.05.2026 (Shift-I)-reg. Release of Admit Cards for Re-schedu",
+      "source_url": "https://cuet.nta.nic.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "c010e2ec00764bc2",
+      "exam": "CUET-UG 2027",
+      "dates_found": [
+        "07 June 2026",
+        "30.05.2026"
+      ],
+      "context": "of Common University Entrance Test [CUET (UG)]-2026 -reg. Successful Conduct of Common University Entrance Test (UG) – CUET (UG) 2026-reg. Release of admit cards for re-scheduled candidates for CUET (UG)- 2026 on 06-07 June 2026-reg. Re-scheduling of examination for the candidates affected due to technical glitch in CUET (UG) – 2026 on 30.05.2026 (Shift-I)-reg. Release of Admit Cards for Re-scheduled CUET (UG) 2026 E",
+      "source_url": "https://cuet.nta.nic.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "d0cce84367f4c9b2",
+      "exam": "CUET-UG 2027",
+      "dates_found": [
+        "07 June 2026",
+        "11 May 2026",
+        "30.05.2026"
+      ],
+      "context": "2026 on 06-07 June 2026-reg. Re-scheduling of examination for the candidates affected due to technical glitch in CUET (UG) – 2026 on 30.05.2026 (Shift-I)-reg. Release of Admit Cards for Re-scheduled CUET (UG) 2026 Examination Candidates-reg. Rescheduling of Common University Entrance Test [CUET (UG)] 2026– Reg. Press Briefing Note on Commencement of the Common University Entrance Test (Undergraduate) — CUET (UG) 2026",
+      "source_url": "https://cuet.nta.nic.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "4a9ca25f4b56b803",
+      "exam": "CUET-UG 2027",
+      "dates_found": [
+        "11 May 2026",
+        "30.05.2026"
+      ],
+      "context": "2026-reg. Re-scheduling of examination for the candidates affected due to technical glitch in CUET (UG) – 2026 on 30.05.2026 (Shift-I)-reg. Release of Admit Cards for Re-scheduled CUET (UG) 2026 Examination Candidates-reg. Rescheduling of Common University Entrance Test [CUET (UG)] 2026– Reg. Press Briefing Note on Commencement of the Common University Entrance Test (Undergraduate) — CUET (UG) 2026 — on 11 May 2026. ",
+      "source_url": "https://cuet.nta.nic.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "f414e498edd1b21e",
+      "exam": "CUET-UG 2027",
+      "dates_found": [
+        "11 May 2026",
+        "30.05.2026"
+      ],
+      "context": "tch in CUET (UG) – 2026 on 30.05.2026 (Shift-I)-reg. Release of Admit Cards for Re-scheduled CUET (UG) 2026 Examination Candidates-reg. Rescheduling of Common University Entrance Test [CUET (UG)] 2026– Reg. Press Briefing Note on Commencement of the Common University Entrance Test (Undergraduate) — CUET (UG) 2026 — on 11 May 2026. News & Events No post to display Introduction The Ministry of Education (MoE), Governme",
+      "source_url": "https://cuet.nta.nic.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "103eacbf6083199d",
+      "exam": "CUET-UG 2027",
+      "dates_found": [
+        "11 May 2026"
+      ],
+      "context": "(UG) 2026 Examination Candidates-reg. Rescheduling of Common University Entrance Test [CUET (UG)] 2026– Reg. Press Briefing Note on Commencement of the Common University Entrance Test (Undergraduate) — CUET (UG) 2026 — on 11 May 2026. News & Events No post to display Introduction The Ministry of Education (MoE), Government of India (GoI) has established the National Testing Agency (NTA) as an independent, autonomous,",
+      "source_url": "https://cuet.nta.nic.in/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "f46c2ee5c0776086",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "14.12.2026"
+      ],
+      "context": "News 2019 UGET 2019 Counselling Exam Details -2027 About Exam Courses Offered Comed Kares Member Institutions Contact Us Click Here for Notification of COMEDK UGET 2027 Exam Date Our Helpline number: 7259466698, or Write to studenthelpdesk@comedk.org Click Here for Notification of COMEDK UGET 2027 Exam Date Notifications Click Here for Notification of COMEDK UGET 2027 Exam Date Notified on 14.12.2026 Important Links ",
+      "source_url": "https://www.comedk.org/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "2c476751626f3b2e",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "14.12.2026"
+      ],
+      "context": "re for Notification of COMEDK UGET 2027 Exam Date Our Helpline number: 7259466698, or Write to studenthelpdesk@comedk.org Click Here for Notification of COMEDK UGET 2027 Exam Date Notifications Click Here for Notification of COMEDK UGET 2027 Exam Date Notified on 14.12.2026 Important Links About us Karnataka Professional Colleges Foundation, in their endeavour to offer an effective, fair and objective testing procedu",
+      "source_url": "https://www.comedk.org/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "857c4707cbaa8a70",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "14.12.2026"
+      ],
+      "context": "259466698, or Write to studenthelpdesk@comedk.org Click Here for Notification of COMEDK UGET 2027 Exam Date Notifications Click Here for Notification of COMEDK UGET 2027 Exam Date Notified on 14.12.2026 Important Links About us Karnataka Professional Colleges Foundation, in their endeavour to offer an effective, fair and objective testing procedure to determine merit of students seeking admission to the member instit",
+      "source_url": "https://www.comedk.org/",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "39e5088a8c888f03",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "08.01.2026"
+      ],
+      "context": "ut UGET Eligibility Criteria CALENDAR OF EVENTS / IMPORTANT DATES Exam Centres 2026 Fee Details Test Pattern SYLLABUS - COMEDK UGET- 2026 FAQS Change Request/ Editing of Application Mock Test Uploading Images Filling Application Form Standard Operating Procedure (SOP) for Exam Instructions for COMEDK EXAM Things Allowed For Exam Notification COMEDK 2026 exam date announcement notified on 08.01.2026 Click Here About U",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "7b7433c5d2d4de3c",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "08.01.2026"
+      ],
+      "context": "/ IMPORTANT DATES Exam Centres 2026 Fee Details Test Pattern SYLLABUS - COMEDK UGET- 2026 FAQS Change Request/ Editing of Application Mock Test Uploading Images Filling Application Form Standard Operating Procedure (SOP) for Exam Instructions for COMEDK EXAM Things Allowed For Exam Notification COMEDK 2026 exam date announcement notified on 08.01.2026 Click Here About UGET COMEDK is the “Consortium of Medical, Engine",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "b3f1c078e01b6279",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "08.01.2026"
+      ],
+      "context": "Test Uploading Images Filling Application Form Standard Operating Procedure (SOP) for Exam Instructions for COMEDK EXAM Things Allowed For Exam Notification COMEDK 2026 exam date announcement notified on 08.01.2026 Click Here About UGET COMEDK is the “Consortium of Medical, Engineering and Dental Colleges of Karnataka” –An autonomous merit determination authority consisting of senior academicians and reputed administ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "096170cac3a9cc6e",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "09 May 2026"
+      ],
+      "context": "entrance examination. To be eligible candidates have to appear for the COMEDK entrance exam which will be held on 09 May 2026. The qualifying examinations prescribed for admission for B.E./B.Tech is second PUC or 10+2 Higher Secondary or equivalent examination recognized by State/Central Government;the last two years of study shall comprise of Physics, Chemistry (or Biotechnology or Biology or Computer Science or Ele",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "1cc36d753e20abb9",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "10 Apr 2026"
+      ],
+      "context": "times. If you have already completed your online application form and have clicked on the “Submit” button, then no changes can be made. You have the option to fill a new application form with an alternate mobile number and email id.However, please note that fee once paid is non-refundable. Also, information provided at the time of registration cannot be changed. Edit facility will be provided to the candidates, from ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "a65fcb539e55703b",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "10 Apr 2026",
+        "13 Apr 2026"
+      ],
+      "context": "a new application form with an alternate mobile number and email id.However, please note that fee once paid is non-refundable. Also, information provided at the time of registration cannot be changed. Edit facility will be provided to the candidates, from 10 Apr 2026 to 13 Apr 2026 (please visit www.comedk.org for updated schedule), to correct select fields in the application form. Editing option for the critical/uni",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "621c730a74b77c16",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "10 Apr 2026",
+        "13 Apr 2026"
+      ],
+      "context": "at the time of registration cannot be changed. Edit facility will be provided to the candidates, from 10 Apr 2026 to 13 Apr 2026 (please visit www.comedk.org for updated schedule), to correct select fields in the application form. Editing option for the critical/unique areas like applicant name, email id, mobile number and Test city are not allowed. Hence candidates are advised to review all information in applicatio",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "cfc3cc739b63ac95",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "10 Apr 2026",
+        "13 Apr 2026"
+      ],
+      "context": "ed. Edit facility will be provided to the candidates, from 10 Apr 2026 to 13 Apr 2026 (please visit www.comedk.org for updated schedule), to correct select fields in the application form. Editing option for the critical/unique areas like applicant name, email id, mobile number and Test city are not allowed. Hence candidates are advised to review all information in application form before clicking on “Submit” button. ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "41144a263c74ee05",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "09 May 2026"
+      ],
+      "context": "single exam only on 09 May 2026 30. If I opt for both COMEDK UGET and Uni-GAUGE E what will be the exam and counseling process? DETAILS COMEDK UGET 2026 Uni-GAUGE E 2026 Exam Date Exam will be held on Saturday, 09th May 2026 Application form and Test Admission Ticket (TAT) Same application form and TAT for both COMEDK & Uni-GAUGE Score card/ Rank Separate Rank Card for COMEDK with Percentile and Ranks in COMEDK Separ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "244801d2718ff7f2",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "10 Apr 2026",
+        "13 Apr 2026"
+      ],
+      "context": "Institutions/University COMEDK institutions are Separate and located in Karnataka Uni-GAUGE institutions are Separate and located across india Change Request/Editing of Application For COMEDK UGET 2026,editing options will be enabled from 2 pm of 10 Apr 2026 to 2 pm of 13 Apr 2026 for editing select fields in the application form. The candidates can change / modify select information furnished in the online applicati",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "9bbb237145cda7d6",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "10 Apr 2026",
+        "13 Apr 2026"
+      ],
+      "context": "ange Request/Editing of Application For COMEDK UGET 2026,editing options will be enabled from 2 pm of 10 Apr 2026 to 2 pm of 13 Apr 2026 for editing select fields in the application form. The candidates can change / modify select information furnished in the online application. This facility is provided to the candidates to rectify any inadvertent mistakes committed in uploading photo and signatures, category details",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "01f931a71afb7a9f",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "10 Apr 2026",
+        "13 Apr 2026"
+      ],
+      "context": "pm of 10 Apr 2026 to 2 pm of 13 Apr 2026 for editing select fields in the application form. The candidates can change / modify select information furnished in the online application. This facility is provided to the candidates to rectify any inadvertent mistakes committed in uploading photo and signatures, category details, and in entering their academic details. Editing option for the critical/unique areas like appl",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2026",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "b1625186cdefd4da",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "27.06.2025"
+      ],
+      "context": "ut UGET Eligibility Criteria CALENDAR OF EVENTS / IMPORTANT DATES Exam Centres 2025 Fee Details Test Pattern SYLLABUS - COMEDK UGET- 2025 FAQS Change Request/ Editing of Application Mock Test Uploading Images Filling Application Form Standard Operating Procedure (SOP) for Exam Instructions for COMEDK EXAM Things Allowed For Exam Notification for Architecture 2025 registration and counselling process notified on 27.06",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "e669e47dfa49a2c6",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "27.06.2025"
+      ],
+      "context": "/ IMPORTANT DATES Exam Centres 2025 Fee Details Test Pattern SYLLABUS - COMEDK UGET- 2025 FAQS Change Request/ Editing of Application Mock Test Uploading Images Filling Application Form Standard Operating Procedure (SOP) for Exam Instructions for COMEDK EXAM Things Allowed For Exam Notification for Architecture 2025 registration and counselling process notified on 27.06.2025 Read more… Notification for Starting the C",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "fe12e2bb301b9427",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "27.06.2025",
+        "07.06.2025",
+        "14.05.2025"
+      ],
+      "context": "ading Images Filling Application Form Standard Operating Procedure (SOP) for Exam Instructions for COMEDK EXAM Things Allowed For Exam Notification for Architecture 2025 registration and counselling process notified on 27.06.2025 Read more… Notification for Starting the COMEDK UGET 2025 Counselling Process Notified on 07.06.2025 Read more… COMEDK UGET Entrance Exam Postponed Date Confirmation Notified on 14.05.2025 R",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "1a08422e40faea96",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "27.06.2025",
+        "07.06.2025",
+        "14.05.2025"
+      ],
+      "context": "ing Application Form Standard Operating Procedure (SOP) for Exam Instructions for COMEDK EXAM Things Allowed For Exam Notification for Architecture 2025 registration and counselling process notified on 27.06.2025 Read more… Notification for Starting the COMEDK UGET 2025 Counselling Process Notified on 07.06.2025 Read more… COMEDK UGET Entrance Exam Postponed Date Confirmation Notified on 14.05.2025 Read more… COMEDK ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "4927ba20a2f11b4d",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "27.06.2025",
+        "07.06.2025",
+        "14.05.2025",
+        "10.05.2025"
+      ],
+      "context": "Allowed For Exam Notification for Architecture 2025 registration and counselling process notified on 27.06.2025 Read more… Notification for Starting the COMEDK UGET 2025 Counselling Process Notified on 07.06.2025 Read more… COMEDK UGET Entrance Exam Postponed Date Confirmation Notified on 14.05.2025 Read more… COMEDK UGET Entrance Exam Postponed 3rd Shifts Few Centres notified on 10.05.2025 Read more… COMEDK UGET Ent",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "98affac6dceb78f6",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "10.05.2025",
+        "09.05.2025",
+        "16.12.2024"
+      ],
+      "context": "Postponed 3rd Shifts Few Centres notified on 10.05.2025 Read more… COMEDK UGET Entrance Exam Postponed Few Centres notified on 09.05.2025 Read more… COMEDK 2025 entrance exam date announcement notified on 16.12.2024 Read more… About UGET COMEDK is the “Consortium of Medical, Engineering and Dental Colleges of Karnataka” –An autonomous merit determination authority consisting of senior academicians and reputed adminis",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "186bc49c561215b4",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "11 Apr 2025",
+        "14 Apr 2025"
+      ],
+      "context": "d later on. If you have already completed your online application form and have submitted the form online, then no changes can be made. You have the option to fill a new application form with an alternate email id. However please note that fee once paid is non-refundable. However, we will be providing facility to the candidates, from 11 Apr 2025 to 14 Apr 2025 (please visit www.comedk.org for updated schedule), to re",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "8931ae33a69946e2",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "11 Apr 2025",
+        "14 Apr 2025"
+      ],
+      "context": "that fee once paid is non-refundable. However, we will be providing facility to the candidates, from 11 Apr 2025 to 14 Apr 2025 (please visit www.comedk.org for updated schedule), to rectify any inadvertent mistakes committed in uploading photo and signatures, category details, Test city preference and academic details. Editing option for the critical/unique areas like applicant name, email id and mobile number are n",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "695d9819004a98c8",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "1 Apr 2025",
+        "14 Apr 2025"
+      ],
+      "context": "Institutions/University COMEDK institutions are Separate and located in Karnataka Uni-GAUGE institutions are Separate and located across india Change Request/Editing of Application For COMEDK UGET 2025,editing options will be enabled from 3 pm of 1 1 Apr 2025 to 2 pm of 14 Apr 2025 for editing select fields in the application form. The candidates can change / modify select information furnished in the online applicat",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "2601e69efb7b5377",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "1 Apr 2025",
+        "14 Apr 2025"
+      ],
+      "context": "nge Request/Editing of Application For COMEDK UGET 2025,editing options will be enabled from 3 pm of 1 1 Apr 2025 to 2 pm of 14 Apr 2025 for editing select fields in the application form. The candidates can change / modify select information furnished in the online application. This facility is provided to the candidates to rectify any inadvertent mistakes committed in uploading photo and signatures, category details",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "c97f49dc9e0468b9",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "1 Apr 2025",
+        "14 Apr 2025"
+      ],
+      "context": "m of 1 1 Apr 2025 to 2 pm of 14 Apr 2025 for editing select fields in the application form. The candidates can change / modify select information furnished in the online application. This facility is provided to the candidates to rectify any inadvertent mistakes committed in uploading photo and signatures, category details, and in entering their academic details. Editing option for the critical/unique areas like appl",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2025",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "82d1f87f6f6c6716",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "24.05.2024"
+      ],
+      "context": "teria CALENDAR OF EVENTS / IMPORTANT DATES Exam Centres 2024 Fee Details Test Pattern SYLLABUS - COMEDK UGET- 2024 FAQS Change Request Mock Test Uploading Images Filling Application Form Standard Operating Procedure (SOP) for Exam Instructions for COMEDK EXAM Things Allowed For Exam Notification Notification Notification for starting COMEDK UGET 2024 Counselling Process. Notified on 24.05.2024 Read More... Notificati",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "5c55a9953e3b67ab",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "24.05.2024",
+        "03.05.2024",
+        "25.09.2023"
+      ],
+      "context": "orm Standard Operating Procedure (SOP) for Exam Instructions for COMEDK EXAM Things Allowed For Exam Notification Notification Notification for starting COMEDK UGET 2024 Counselling Process. Notified on 24.05.2024 Read More... Notification for revised timings of exam notified on 03.05.2024 Read More... COMEDK 2024 entrance exam date announcement notified on 25.09.2023 Read More... About UGETAbout UGETAbout UGET Eligi",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "263f6c2290e37672",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "24.05.2024",
+        "03.05.2024",
+        "25.09.2023"
+      ],
+      "context": "MEDK UGET 2024 Counselling Process. Notified on 24.05.2024 Read More... Notification for revised timings of exam notified on 03.05.2024 Read More... COMEDK 2024 entrance exam date announcement notified on 25.09.2023 Read More... About UGETAbout UGETAbout UGET Eligibility CriteriaEligibility Criteria CALENDAR OF EVENTS / IMPORTANT DATES About UGET COMEDK is the “Consortium of Medical, Engineering and Dental Colleges o",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "2a090772f6d89e01",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "25.09.2023"
+      ],
+      "context": "EDK 2024 entrance exam date announcement notified on 25.09.2023 Read More... About UGETAbout UGETAbout UGET Eligibility CriteriaEligibility Criteria CALENDAR OF EVENTS / IMPORTANT DATES About UGET COMEDK is the “Consortium of Medical, Engineering and Dental Colleges of Karnataka” –An autonomous merit determination authority consisting of senior academicians and reputed administrative officers who have been associated",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "cd90b2096f568e65",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "01 Feb 2024"
+      ],
+      "context": "nerating the ranks, no changes will be made to the already prescribed eligibility criteria. Rank Card will be generated only for those candidates who become eligible for admission to Under Graduate Courses as per the regulations of AICTE / VTU. CALENDAR OF EVENTS / IMPORTANT DATESFee DetailsTest Pattern Test PatternSYLLABUS - COMEDK UGET- 2024 FAQS Calendar of Events -COMEDK Exam 2024 DATE DAY EVENT 01 Feb 2024 2 PM ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "b23a5a049157ca6d",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "01 Feb 2024",
+        "15 Feb 2024",
+        "05 April 2024"
+      ],
+      "context": "Card will be generated only for those candidates who become eligible for admission to Under Graduate Courses as per the regulations of AICTE / VTU. CALENDAR OF EVENTS / IMPORTANT DATESFee DetailsTest Pattern Test PatternSYLLABUS - COMEDK UGET- 2024 FAQS Calendar of Events -COMEDK Exam 2024 DATE DAY EVENT 01 Feb 2024 2 PM Thursday Application start date 15 Feb 2024 12 noon Thursday Mock test made available online 05 A",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "05507cec2cb8b810",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "01 Feb 2024",
+        "15 Feb 2024",
+        "05 April 2024",
+        "08 April 2024",
+        "16 April 2024"
+      ],
+      "context": "ENTS / IMPORTANT DATESFee DetailsTest Pattern Test PatternSYLLABUS - COMEDK UGET- 2024 FAQS Calendar of Events -COMEDK Exam 2024 DATE DAY EVENT 01 Feb 2024 2 PM Thursday Application start date 15 Feb 2024 12 noon Thursday Mock test made available online 05 April 2024 4.30 PM First extended date 08 April 2024 10:30 AM Last Date further extended to 10th April 2024 04.30PM Monday wednesday Application end date 16 April ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "0d1af0c1c6cfc0fc",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "01 Feb 2024",
+        "15 Feb 2024",
+        "05 April 2024",
+        "08 April 2024",
+        "16 April 2024",
+        "18 April 2024"
+      ],
+      "context": "COMEDK Exam 2024 DATE DAY EVENT 01 Feb 2024 2 PM Thursday Application start date 15 Feb 2024 12 noon Thursday Mock test made available online 05 April 2024 4.30 PM First extended date 08 April 2024 10:30 AM Last Date further extended to 10th April 2024 04.30PM Monday wednesday Application end date 16 April 2024 12 Noon Tuesday Start date to edit select fields in application form 18 April 2024 4 pm Thursday Last date ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "da057f3bfce61148",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "15 Feb 2024",
+        "05 April 2024",
+        "08 April 2024",
+        "16 April 2024",
+        "18 April 2024",
+        "07 May 2024"
+      ],
+      "context": "b 2024 2 PM Thursday Application start date 15 Feb 2024 12 noon Thursday Mock test made available online 05 April 2024 4.30 PM First extended date 08 April 2024 10:30 AM Last Date further extended to 10th April 2024 04.30PM Monday wednesday Application end date 16 April 2024 12 Noon Tuesday Start date to edit select fields in application form 18 April 2024 4 pm Thursday Last date to edit select fields in application ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "8a4a9fbf63baad75",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "15 Feb 2024",
+        "05 April 2024",
+        "08 April 2024",
+        "16 April 2024",
+        "18 April 2024",
+        "07 May 2024"
+      ],
+      "context": "ay Application start date 15 Feb 2024 12 noon Thursday Mock test made available online 05 April 2024 4.30 PM First extended date 08 April 2024 10:30 AM Last Date further extended to 10th April 2024 04.30PM Monday wednesday Application end date 16 April 2024 12 Noon Tuesday Start date to edit select fields in application form 18 April 2024 4 pm Thursday Last date to edit select fields in application form 07 May 2024 1",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "ddc920f0d42447bb",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "05 April 2024",
+        "08 April 2024",
+        "16 April 2024",
+        "18 April 2024",
+        "07 May 2024"
+      ],
+      "context": "y Mock test made available online 05 April 2024 4.30 PM First extended date 08 April 2024 10:30 AM Last Date further extended to 10th April 2024 04.30PM Monday wednesday Application end date 16 April 2024 12 Noon Tuesday Start date to edit select fields in application form 18 April 2024 4 pm Thursday Last date to edit select fields in application form 07 May 2024 10 pm Tuesday Start date for download of Test Admissio",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "81d37656b5f226ad",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "16 April 2024",
+        "18 April 2024",
+        "07 May 2024",
+        "12 May 2024"
+      ],
+      "context": "24 10:30 AM Last Date further extended to 10th April 2024 04.30PM Monday wednesday Application end date 16 April 2024 12 Noon Tuesday Start date to edit select fields in application form 18 April 2024 4 pm Thursday Last date to edit select fields in application form 07 May 2024 10 pm Tuesday Start date for download of Test Admission Ticket (TAT) on the website 12 May 2024 Sunday COMEDK UGET & Uni-GAUGE E 2024 Entranc",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2024",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "4b09830bb2d4bdd2",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "24 April 2023"
+      ],
+      "context": "the course list provided in the website? The course list provided in the website is limited to only those courses offered by COMEDK Member Institutions. 14. When is the last date to apply? Last date for filling in the Online Application Form is on or before 24 April 2023. However please check our website www.comedk.org for latest updates. 15. What is the procedure of seat selection? Selection of seats for the Under G",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2023",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "c047d2e5fc54238f",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "24 April 2023"
+      ],
+      "context": "vided in the website? The course list provided in the website is limited to only those courses offered by COMEDK Member Institutions. 14. When is the last date to apply? Last date for filling in the Online Application Form is on or before 24 April 2023. However please check our website www.comedk.org for latest updates. 15. What is the procedure of seat selection? Selection of seats for the Under Graduate course in M",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2023",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "f1884dcfa7578a5f",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "24 April 2023"
+      ],
+      "context": "t provided in the website is limited to only those courses offered by COMEDK Member Institutions. 14. When is the last date to apply? Last date for filling in the Online Application Form is on or before 24 April 2023. However please check our website www.comedk.org for latest updates. 15. What is the procedure of seat selection? Selection of seats for the Under Graduate course in Member Institutions is based on merit",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2023",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "1aebcd8aa3956753",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "26 April 2023",
+        "29 April 2023"
+      ],
+      "context": "d later on. If you have already completed your online application form and have submitted the form online, then no changes can be made. You have the option to fill a new application form with an alternate email id. However please note that fee once paid is non-refundable. However, we will be providing facility to the candidates, from 26 April 2023 to 29 April 2023 (please visit www.comedk.org for updated schedule), t",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2023",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "9892d1f053d7ed2c",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "26 April 2023",
+        "29 April 2023"
+      ],
+      "context": "t fee once paid is non-refundable. However, we will be providing facility to the candidates, from 26 April 2023 to 29 April 2023 (please visit www.comedk.org for updated schedule), to rectify any inadvertent mistakes committed in uploading photo and signatures, category details, Test city preference and academic details. Editing option for the critical/unique areas like application name, date of birth, email id, mobi",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2023",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "48d91800fa8ffe34",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "29.04.2023",
+        "01.05.2023"
+      ],
+      "context": "titutions are Separate Change Request Change Request For COMEDK UGET 2023, editing options will be enabled from 29.04.2023 to 01.05.2023 for editing select fields in the application form. The candidates can change / modify select information furnished in the online application. This facility is provided to the candidates to rectify any inadvertent mistakes committed in uploading photo and signatures, category details",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2023",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "e5ac5a3212b898b7",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "29.04.2023",
+        "01.05.2023"
+      ],
+      "context": "be enabled from 29.04.2023 to 01.05.2023 for editing select fields in the application form. The candidates can change / modify select information furnished in the online application. This facility is provided to the candidates to rectify any inadvertent mistakes committed in uploading photo and signatures, category details, Test city preference (subject to availability) and in entering their academic details. Editing",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2023",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "2787aedd059a42f8",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "1 May 2022"
+      ],
+      "context": "nerating the ranks, no changes will be made to the already prescribed eligibility criteria. Rank Card will be generated only for those candidates who become eligible for admission to under Graduate Courses as per the regulations of AICTE / VTU. CALENDAR OF EVENTS / IMPORTANT DATES Calendar of Events Revised date updated on 1 May 2022. Please keep visiting this section for information on other dates like Rank card etc",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2022",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "2eaab90378d8398c",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "1 May 2022",
+        "14 March 2022"
+      ],
+      "context": "Card will be generated only for those candidates who become eligible for admission to under Graduate Courses as per the regulations of AICTE / VTU. CALENDAR OF EVENTS / IMPORTANT DATES Calendar of Events Revised date updated on 1 May 2022. Please keep visiting this section for information on other dates like Rank card etc. DATE DAY EVENT 14 March 2022 Monday Start date for registration and issue of online Application",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2022",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "511d2e96938243e8",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "1 May 2022",
+        "14 March 2022",
+        "15 April 2022",
+        "17 May 2022"
+      ],
+      "context": "vised date updated on 1 May 2022. Please keep visiting this section for information on other dates like Rank card etc. DATE DAY EVENT 14 March 2022 Monday Start date for registration and issue of online Application for COMEDK UGET /Uni-GAUGE E 2022 15 April 2022 Friday Mock test made available online. 14 May 22 Till 11:55 pm Saturday Last date for online payments and Last date for Submission of completed application ",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2022",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "64d29874b32d6d37",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "14 March 2022",
+        "15 April 2022",
+        "17 May 2022"
+      ],
+      "context": "Please keep visiting this section for information on other dates like Rank card etc. DATE DAY EVENT 14 March 2022 Monday Start date for registration and issue of online Application for COMEDK UGET /Uni-GAUGE E 2022 15 April 2022 Friday Mock test made available online. 14 May 22 Till 11:55 pm Saturday Last date for online payments and Last date for Submission of completed application online 17 May 2022 From 10 am Tues",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2022",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "d3b3e224b6bdc455",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "15 April 2022",
+        "17 May 2022",
+        "19 May 2022"
+      ],
+      "context": "for registration and issue of online Application for COMEDK UGET /Uni-GAUGE E 2022 15 April 2022 Friday Mock test made available online. 14 May 22 Till 11:55 pm Saturday Last date for online payments and Last date for Submission of completed application online 17 May 2022 From 10 am Tuesday Start date to edit select fields in application form 19 May 2022 Till 11:55 pm Thursday Last date to edit select fields in appli",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2022",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    },
+    {
+      "fingerprint": "6b9eb7b257bc9d27",
+      "exam": "COMEDK UGET 2027",
+      "dates_found": [
+        "15 April 2022",
+        "17 May 2022",
+        "19 May 2022",
+        "09 June 2022"
+      ],
+      "context": "ne Application for COMEDK UGET /Uni-GAUGE E 2022 15 April 2022 Friday Mock test made available online. 14 May 22 Till 11:55 pm Saturday Last date for online payments and Last date for Submission of completed application online 17 May 2022 From 10 am Tuesday Start date to edit select fields in application form 19 May 2022 Till 11:55 pm Thursday Last date to edit select fields in application form. 09 June 2022 From 2 p",
+      "source_url": "https://www.comedk.org/about-uget-and-notification-2022",
+      "review_status": "Needs human verification",
+      "new_since_previous_check": true
+    }
+  ],
+  "limitations": [
+    "This watcher scans official homepages and up to five same-domain notice/admission links per exam.",
+    "Date-like text is shown with source context and is not automatically confirmed.",
+    "Image-only/scanned PDFs, JavaScript-only content, inaccessible pages and notices linked outside the homepage may be missed.",
+    "Application status is never automatically changed to open or closed; verify the linked official notice before acting."
+  ]
 }
