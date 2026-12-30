@@ -5,7 +5,8 @@ on:
     paths-ignore:
       - monitor.json
   schedule:
-    - cron: "0 4 * * *"
+    - cron: "30 9 * * *"
+      timezone: "Asia/Kolkata"
   workflow_dispatch:
 permissions:
   contents: write
