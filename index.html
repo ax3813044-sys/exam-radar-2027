@@ -12,7 +12,7 @@ main{max-width:1200px;margin:auto;padding:40px 22px 70px}.top{display:flex;justi
 <div class="legend"><span class="pill open">APPLICATIONS OPEN</span><span class="pill closed">APPLICATIONS CLOSED</span><span class="pill pending">NOT OPEN YET</span><span class="pill announced">EXAM DATE ANNOUNCED</span></div>
 <div id="cards" class="grid"></div>
 <section class="section"><h2>How to read the statuses</h2><p class="small">OPEN means the official admissions source says the 2027 application window is active. CLOSED means the relevant application window has ended. NOT OPEN YET means no active 2027 application window is published. A blue date badge means the exam date has been officially announced; it does not mean registration is open.</p></section>
-<div class="foot"><b>Accuracy note:</b> These are point-in-time findings, not a guarantee that an institution will not change its schedule. Check the linked official source before submitting an application. Where an official site has not published a 2027 application schedule, the dashboard says NOT OPEN YET rather than guessing. Cutoffs and ranks vary by category, programme, seat pool and counselling round; hover or keyboard-focus a card for context.<p id="updated" class="small">Status review completed 30 December 2026. The automated daily scan is a separate notice-discovery aid and does not silently change these certified statuses.</p><p class="small"><a href="https://github.com/ax3813044-sys/exam-radar-2027">Open project repository ↗</a></p></div>
+<div class="foot"><b>Accuracy note:</b> These are point-in-time findings, not a guarantee that an institution will not change its schedule. Check the linked official source before submitting an application. Where an official site has not published a 2027 application schedule, the dashboard says NOT OPEN YET rather than guessing. Cutoffs and ranks vary by category, programme, seat pool and counselling round; hover or keyboard-focus a card for context.<p id="updated" class="small">Loading latest official application-status check…</p><p class="small"><a href="https://github.com/ax3813044-sys/exam-radar-2027">Open project repository ↗</a></p></div>
 </main><script>
 const exams=[
 {name:"JEE Main 2027",org:"NTA · Engineering",status:"closed",label:"SESSION 1 CLOSED",date:"Session 1 closed · Session 2 opens 5 Jan",detail:"Session 1 regular applications ended 22 Nov; late applications ended 26 Nov 2026. Session 2 application window: 5 Jan–3 Feb 2027.",examDate:"20–28 Jan 2027 (Session 1)",examAnnounced:true,site:"https://jeemain.nta.nic.in/",admissions:"https://jeemain.nta.nic.in/",source:"https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf",tip:"JEE Main qualifying percentiles and JoSAA closing ranks are different measures. NIT/IIIT admission depends on category, home-state or other-state quota, programme and counselling round."},
@@ -28,4 +28,31 @@ const exams=[
 ];
 function render(){const q=document.querySelector('#search').value.toLowerCase(),f=document.querySelector('#filter').value,root=document.querySelector('#cards');root.innerHTML='';exams.filter(e=>(f==='all'||e.status===f)&&[e.name,e.org,e.detail].join(' ').toLowerCase().includes(q)).forEach(e=>{const c=document.createElement('article');c.className='card';c.tabIndex=0;const status=document.createElement('span');status.className='pill '+e.status;status.textContent=e.label;const h=document.createElement('h2');h.textContent=e.name;const org=document.createElement('div');org.className='sub';org.textContent=e.org;const line=document.createElement('div');line.className='date';line.textContent=e.date;const detail=document.createElement('p');detail.className='detail';detail.textContent=e.detail;const tags=document.createElement('div');tags.className='tagline';if(e.examAnnounced){const b=document.createElement('span');b.className='pill announced';b.textContent='EXAM DATE ANNOUNCED';tags.append(b)}const examdate=document.createElement('span');examdate.className='small';examdate.textContent=e.examDate;tags.append(examdate);const links=document.createElement('div');links.className='links';for(const [label,url] of [['Official website ↗',e.site],['Admissions ↗',e.admissions],['Status source ↗',e.source]]){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent=label;links.append(a)}const tip=document.createElement('div');tip.className='tip';tip.textContent='Cutoff & rank context: '+e.tip;c.append(status,h,org,line,detail,tags,links,tip);root.append(c)});if(!root.children.length)root.textContent='No matching exams. Try another search.'}
 document.querySelector('#search').addEventListener('input',render);document.querySelector('#filter').addEventListener('change',render);render();
+async function loadLiveStatuses(){
+  const stamp=document.querySelector('#updated');
+  try{
+    const response=await fetch('./monitor.json?fresh='+Date.now(),{cache:'no-store'});
+    if(!response.ok) throw new Error('status feed unavailable');
+    const feed=await response.json();
+    const apps=feed.applications||{};
+    for(const exam of exams){
+      const live=apps[exam.name];
+      if(!live||!['open','closed','pending'].includes(live.status)) continue;
+      exam.status=live.status;
+      exam.label=live.label||({open:'APPLICATIONS OPEN',closed:'APPLICATIONS CLOSED',pending:'NOT OPEN YET'}[live.status]);
+      if(live.status==='open'&&live.end) exam.date='Applications open · deadline '+new Date(live.end+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+      else if(live.status==='pending'&&live.start) exam.date='Applications expected to open '+new Date(live.start+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+      else if(live.status==='open') exam.date='Applications open · check official portal for deadline';
+      else if(live.status==='closed') exam.date='Applications closed · see official notice';
+      if(live.source_url) exam.source=live.source_url;
+      if(live.basis) exam.detail=live.basis+'. '+exam.detail;
+    }
+    render();
+    const checked=feed.checked_at?new Date(feed.checked_at).toLocaleString('en-IN',{timeZone:'Asia/Kolkata'}):'time unavailable';
+    stamp.textContent='Live application statuses · checked '+checked+' IST. '+(feed.summary||'');
+  }catch(error){
+    stamp.textContent='Live status feed is temporarily unavailable. Showing the last published dashboard status; check each official source before applying.';
+  }
+}
+loadLiveStatuses();
 </script></body></html>
