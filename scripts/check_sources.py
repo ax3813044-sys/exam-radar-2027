@@ -70,7 +70,10 @@ def extract_candidates(text, exam, url):
     text=re.sub(r"\s+"," ",text); found={}
     for match in KEYWORDS.finditer(text):
         snippet=text[max(0,match.start()-170):min(len(text),match.end()+260)].strip(" .;|")
+        # Keep only dates explicitly mentioning the tracked admission year.
+        # This prevents stale 2022-2026 archive pages from polluting the 2027 notice feed.
         dates=list(dict.fromkeys(d.group(0) for pat in DATE_PATTERNS for d in pat.finditer(snippet)))
+        dates=[d for d in dates if re.search(r"\\b2027\\b", d)]
         if not dates: continue
         fp=hashlib.sha256((exam+url+snippet).encode()).hexdigest()[:16]
         found[fp]={"fingerprint":fp,"exam":exam,"dates_found":dates,"context":snippet[:420],"source_url":url,"review_status":"Needs human verification"}
