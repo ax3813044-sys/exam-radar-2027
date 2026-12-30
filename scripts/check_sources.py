@@ -130,6 +130,8 @@ def automatic_application_status(exam, pages):
             return {"status":"open","label":"APPLICATIONS OPEN","window":window["name"],"start":window["start"],"end":window["end"],"source_url":window["url"],"basis":"Published official application window"}
         if TODAY < start:
             return {"status":"pending","label":"NOT OPEN YET","window":window["name"],"start":window["start"],"end":window["end"],"source_url":window["url"],"basis":"Published official application window"}
+        if TODAY > end:
+            return {"status":"closed","label":"APPLICATIONS CLOSED","window":window["name"],"start":window["start"],"end":window["end"],"source_url":window["url"],"basis":"Published official application deadline has passed"}
     # For newly announced cycles, require explicit 2027 wording on the official page.
     for url, page in pages:
         plain=re.sub(r"\s+"," ",page)
