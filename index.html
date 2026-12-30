@@ -40,7 +40,11 @@ async function loadLiveStatuses(){
       if(!live||!['open','closed','pending'].includes(live.status)) continue;
       exam.status=live.status;
       exam.label=live.label||({open:'APPLICATIONS OPEN',closed:'APPLICATIONS CLOSED',pending:'NOT OPEN YET'}[live.status]);
-      if(live.status==='open'&&live.end) exam.date='Applications open · deadline '+new Date(live.end+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+      if(exam.name==='JEE Main 2027' && live.window==='Session 2' && live.status==='pending'){
+        exam.label='SESSION 1 CLOSED · SESSION 2 NOT OPEN YET';
+        exam.date='Session 1 is over · Session 2 opens 5 Jan 2027';
+        exam.detail='JEE Main Session 1 applications are closed. Session 2 applications are not open yet; the published window is 5 Jan–3 Feb 2027.';
+      } else if(live.status==='open'&&live.end) exam.date='Applications open · deadline '+new Date(live.end+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
       else if(live.status==='pending'&&live.start) exam.date='Applications expected to open '+new Date(live.start+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
       else if(live.status==='open') exam.date='Applications open · check official portal for deadline';
       else if(live.status==='closed') exam.date='Applications closed · see official notice';
