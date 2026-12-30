@@ -25,7 +25,7 @@ DATE_PATTERNS = [
     re.compile(r"\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+(?:0?[1-9]|[12]\d|3[01])\s*,?\s*20\d{2}\b", re.I),
     re.compile(r"\b(?:0?[1-9]|[12]\d|3[01])[-/.](?:0?[1-9]|1[0-2])[-/.]20\d{2}\b"),
 ]
-MAX_BYTES, MAX_LINKS = 2_500_000, 5
+MAX_BYTES, MAX_LINKS = 2_500_000, 3
 HEADERS = {"User-Agent": "ExamRadar2027-OfficialNoticeWatcher/1.0"}
 
 class Parser(HTMLParser):
@@ -42,7 +42,7 @@ class Parser(HTMLParser):
 
 def fetch(url):
     req=urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=18) as r:
+    with urllib.request.urlopen(req, timeout=10) as r:
         return r.geturl(), r.headers.get_content_type(), r.read(MAX_BYTES+1)[:MAX_BYTES]
 
 def page_text(url, kind, data):
