@@ -83,16 +83,18 @@ previous={}
 try: previous=json.loads(Path("monitor.json").read_text(encoding="utf-8"))
 except Exception: pass
 old={x.get("fingerprint") for x in previous.get("candidates",[]) if isinstance(x,dict)}
-results=[]; candidates={}
+results=[]; candidates={}; page_cache={}
 for exam, home in SOURCES.items():
     result={"exam":exam,"homepage":home,"reachable":False,"pages_checked":[],"error":None}
     try:
         final,kind,data=fetch(home); result["reachable"]=True; result["pages_checked"].append(final)
         text,links=page_text(final,kind,data)
+        page_cache[exam]=[(final,text)]
         for item in extract_candidates(text,exam,final): candidates[item["fingerprint"]]=item
         for url in notice_links(final,links):
             try:
                 u,k,d=fetch(url); t,_=page_text(u,k,d); result["pages_checked"].append(u)
+                page_cache.setdefault(exam,[]).append((u,t))
                 for item in extract_candidates(t,exam,u): candidates[item["fingerprint"]]=item
             except Exception: pass
     except Exception as exc: result["error"]=type(exc).__name__
@@ -147,13 +149,7 @@ def automatic_application_status(exam, pages):
 applications={}
 for source_result in results:
     exam_name=source_result["exam"]
-    page_texts=[]
-    for page_url in source_result["pages_checked"]:
-        try:
-            final_url, content_type, raw=fetch(page_url)
-            extracted,_=page_text(final_url,content_type,raw)
-            page_texts.append((final_url,extracted))
-        except Exception: pass
+    page_texts=page_cache.get(exam_name,[])
     applications[exam_name]=automatic_application_status(exam_name,page_texts)
 
 payload={
