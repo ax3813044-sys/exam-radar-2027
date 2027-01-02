@@ -1,9 +1,9 @@
 {
-  "checked_at": "2027-01-01T11:57:02+00:00",
-  "summary": "8/10 official homepages reachable; 36 date-bearing snippets found; 1 new since last scan. All candidates require human verification.",
+  "checked_at": "2027-01-02T10:57:41+00:00",
+  "summary": "8/10 official homepages reachable; 36 date-bearing snippets found; 0 new since last scan. All candidates require human verification.",
   "reachable_count": 8,
   "source_count": 10,
-  "new_candidate_count": 1,
+  "new_candidate_count": 0,
   "sources": [
     {
       "exam": "JEE Main 2027",
@@ -495,7 +495,7 @@
       "context": "IAT 2027 Examination Date The IISER Aptitude Test (IAT) 2027 will be conducted on Sunday, June 6, 2027 across centres in India. View Important Dates Home | Admissions | Important Dates Soon | Notices | Alumni | FAQs | Contact Indian Institute of Science Education and Research Thiruvananthapuram, Maruthamala PO, Vithura, Thiruvananthapuram - 695551, Keralam. askjac2027@iisertvm.ac.in +91 471 2778585 / +91 471 2778595 ",
       "source_url": "https://iiseradmission.in/notices",
       "review_status": "Needs human verification",
-      "new_since_previous_check": true
+      "new_since_previous_check": false
     }
   ],
   "applications": {
